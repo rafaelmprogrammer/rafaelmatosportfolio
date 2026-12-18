@@ -2715,3 +2715,41 @@ input:focus-visible + .slider {
 @media (max-width: 423px) {
   #education-section ul li { margin-bottom: 14px; }
 }
+
+/* About: the text sits beside the statue, vertically centred on it */
+@media (min-width: 992px) {
+  #about-section .about-text {
+    grid-column: 2;
+    grid-row: 2 / span 2;
+    align-self: center;
+  }
+}
+
+/* Light/dark switch: anchored to the bottom of the intro, not to the window height
+   (on tall screens it used to fall onto the About title) */
+@media (min-width: 992px) {
+  #intro-section .theme-toggle-wrapper { top: auto !important; bottom: 0 !important; }
+}
+
+/* WCAG 2.2 target size: stand-alone links at least 24px tall */
+#projects-section .featured-links a,
+#contact-section .contact-links a,
+#curriculum-section .cv-links a {
+  display: inline-block;
+  padding-top: 4px;
+  padding-bottom: 4px;
+}
+
+/* Readable small text on phones and tablets (was 8–9.6px) */
+@media (max-width: 991px) {
+  .theme-toggle-wrapper .light-theme,
+  .theme-toggle-wrapper .dark-theme { font-size: 12px !important; }
+  .mySwiper .badge { font-size: 12px !important; }
+}
+
+/* Frameworks: one column until there is room for two (long names were breaking) */
+@media (max-width: 1199px) {
+  #curriculum-section .frameworks ul { grid-template-columns: auto !important; }
+}
+#curriculum-section .frameworks li,
+#curriculum-section .languages li { white-space: nowrap; }

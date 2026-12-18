@@ -368,3 +368,9 @@ body.light-mode .badge-projeto {
   }
   #main-projeto #a-projeto { justify-self: end; text-align: right; }
 }
+
+/* Readable tags and link on phones (were 9.6px and 11.2px) */
+@media (max-width: 991px) {
+  #main-projeto .badge-projeto { font-size: 12px !important; }
+  #main-projeto #a-projeto { font-size: 14px !important; padding: 4px 0; }
+}
