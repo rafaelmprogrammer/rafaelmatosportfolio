@@ -16,7 +16,7 @@
       href="./assets/images/logo/logo_placeholder.png"
       type="image/x-icon"
     />
-    <title>Rafael Matos | Junior Back-end Developer · Java &amp; Spring Boot</title>
+    <title>Rafael Matos | Full Stack Developer</title>
     <!--Put here the final preferred version of the page - PREENCHER-->
     <link rel="canonical" href="https://rafaelmprogrammer.github.io/rafaelmatosportfolio/index.html" />
     <!--Including Bootstrap-->
@@ -37,7 +37,87 @@
   </head>
   <body class="dark-mode">
     <!--Main content of the website-->
-    <div id="header"></div>
+    <div id="header">
+<!--Header with navbar-->
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Main navigation">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand me-auto" href="index.html" aria-label="Home">
+        <div id="logo-animado"></div> 
+      </a>
+
+      <!-- Toggle mobile menu -->
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar links aligned to right -->
+      <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+        <ul class="navbar-nav ms-auto d-lg-flex align-items-right">
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="index.html#about-section"
+              data-translate="about"
+              >about</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="index.html#curriculum-section"
+              data-translate="curriculum"
+              >curriculum</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="index.html#projects-section"
+              data-translate="projects"
+              >projects</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="index.html#contact-section"
+              data-translate="contact"
+              >contact</a
+            >
+          </li>
+          <!-- Language switchers -->
+          <li class="nav-item lang-switch d-flex">
+            <a
+              class="nav-link active"
+              href="?lang=en"
+              data-lang="en"
+              aria-label="en, English"
+              >en</a
+            >
+            <a
+              class="nav-link"
+              href="?lang=pt"
+              data-lang="pt"
+              aria-label="pt, Português" lang="pt"
+              >pt</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+    </div>
     <main>
       <div id="side-nav">
         <a
@@ -194,46 +274,23 @@
       <section id="curriculum-section" class="my-2">
         <h2 class="text-center my-4" data-translate="softwareSkills">Software Skills</h2>
         <div class="justify-content-center container-software mx-3 my-2">
-          <div class="background-software-img mx-1">
-            <img
-              class="software-img img-fluid mx-2"
-              src="./assets/images/icons/tech/icons8-visual-studio.svg"
-              alt="Visual Studio Code Icon"
-                        loading="lazy"
-
-            />
+          <div class="background-software-img mx-1" title="IntelliJ IDEA">
+            <img class="software-img img-fluid mx-2" src="./assets/images/icons/tools/intellijidea.svg" alt="IntelliJ IDEA" width="28" height="28" loading="lazy" />
           </div>
-          <div class="background-software-img mx-1">
-            <img
-              class="software-img img-fluid mx-2"
-              src="./assets/images/icons/tech/icons8-visual-studio-code-2019.svg"
-              alt="Microsoft Visual Studio Icon"
-            />
+          <div class="background-software-img mx-1" title="Java">
+            <img class="software-img img-fluid mx-2" src="./assets/images/icons/tools/openjdk.svg" alt="Java" width="28" height="28" loading="lazy" />
           </div>
-          <div class="background-software-img mx-1">
-            <img
-              class="software-img img-fluid mx-2"
-              src="./assets/images/icons/tech/icons8-c++.png"
-              alt="Dev C++ Icon"
-            />
+          <div class="background-software-img mx-1" title="Spring Boot">
+            <img class="software-img img-fluid mx-2" src="./assets/images/icons/tools/springboot.svg" alt="Spring Boot" width="28" height="28" loading="lazy" />
           </div>
-          <div class="background-software-img mx-1">
-            <img
-              class="software-img img-fluid mx-2"
-              src="./assets/images/icons/tech/icons8-unity.svg"
-              alt="Unity Icon"
-                        loading="lazy"
-
-            />
+          <div class="background-software-img mx-1" title="Docker">
+            <img class="software-img img-fluid mx-2" src="./assets/images/icons/tools/docker.svg" alt="Docker" width="28" height="28" loading="lazy" />
           </div>
-          <div class="background-software-img mx-1">
-            <img
-              class="software-img img-fluid mx-2"
-              src="./assets/images/icons/tech/icons8-unreal-engine.svg"
-              alt="Unreal Engine Icon"
-                        loading="lazy"
-
-            />
+          <div class="background-software-img mx-1" title="Git">
+            <img class="software-img img-fluid mx-2" src="./assets/images/icons/tools/git.svg" alt="Git" width="28" height="28" loading="lazy" />
+          </div>
+          <div class="background-software-img mx-1" title="GitHub Actions">
+            <img class="software-img img-fluid mx-2" src="./assets/images/icons/tools/githubactions.svg" alt="GitHub Actions" width="28" height="28" loading="lazy" />
           </div>
         </div>
         <div class="languages-frameworks">
@@ -487,6 +544,7 @@
       <section id="contact-section" class="text-start">
         <h2 class="contact-title text-start my-4 mx-3" data-translate="contactTitle">Let's work together</h2>
         <p class="contact-text mx-3" data-translate="contactText">I'm open to junior back-end or full-stack roles. Send me an email or a message on LinkedIn.</p>
+        <a class="contact-btn mx-3" href="mailto:rafaelmatos.programmer@gmail.com" data-translate="emailMe">Send me an email</a>
         <ul class="contact-links mx-3">
           <li><a href="mailto:rafaelmatos.programmer@gmail.com">rafaelmatos.programmer@gmail.com</a></li>
           <li><a href="https://www.linkedin.com/in/rafael-matos-8227ab317/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>

@@ -261,20 +261,19 @@ window.addEventListener('scroll', () => {
 // Função para carregar o header e footer dinamicamente
 async function loadHeaderAndFooter() {
   try {
+    // The header is written directly in each page (no layout shift); it is only fetched if a page leaves it empty
+    const headerEl = document.getElementById('header');
+    const needsHeader = !headerEl.querySelector('header');
     const [headerRes, footerRes] = await Promise.all([
-      fetch('./components/header.html'),
+      needsHeader ? fetch('./components/header.html') : null,
       fetch('./components/footer.html'),
     ]);
 
-    const headerHtml = await headerRes.text();
-    const footerHtml = await footerRes.text();
-
     // 🧼 Sanitiza antes de injetar
-    const sanitizedHeader = DOMPurify.sanitize(headerHtml);
-    const sanitizedFooter = DOMPurify.sanitize(footerHtml);
-
-    document.getElementById('header').innerHTML = sanitizedHeader;
-    document.getElementById('footer').innerHTML = sanitizedFooter;
+    if (needsHeader) {
+      headerEl.innerHTML = DOMPurify.sanitize(await headerRes.text());
+    }
+    document.getElementById('footer').innerHTML = DOMPurify.sanitize(await footerRes.text());
 
     var animation = bodymovin.loadAnimation({
       container: document.getElementById('logo-animado'),

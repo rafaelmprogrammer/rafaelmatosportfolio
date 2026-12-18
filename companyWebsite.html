@@ -34,7 +34,87 @@
     <link rel="stylesheet" href="./css/responsive.css" />
   </head>
   <body class="dark-mode">
-    <div id="header"></div>
+    <div id="header">
+<!--Header with navbar-->
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark" aria-label="Main navigation">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand me-auto" href="index.html" aria-label="Home">
+        <div id="logo-animado"></div> 
+      </a>
+
+      <!-- Toggle mobile menu -->
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar links aligned to right -->
+      <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+        <ul class="navbar-nav ms-auto d-lg-flex align-items-right">
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="index.html#about-section"
+              data-translate="about"
+              >about</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="index.html#curriculum-section"
+              data-translate="curriculum"
+              >curriculum</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="index.html#projects-section"
+              data-translate="projects"
+              >projects</a
+            >
+          </li>
+          <li class="nav-item">
+            <a
+              class="nav-link"
+              href="index.html#contact-section"
+              data-translate="contact"
+              >contact</a
+            >
+          </li>
+          <!-- Language switchers -->
+          <li class="nav-item lang-switch d-flex">
+            <a
+              class="nav-link active"
+              href="?lang=en"
+              data-lang="en"
+              aria-label="en, English"
+              >en</a
+            >
+            <a
+              class="nav-link"
+              href="?lang=pt"
+              data-lang="pt"
+              aria-label="pt, Português" lang="pt"
+              >pt</a
+            >
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+    </div>
     <!-- Main Content -->
     <main class="container text-center py-5 my-3" id="main-projeto">
       <!-- Title -->
