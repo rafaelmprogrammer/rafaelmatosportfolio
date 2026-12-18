@@ -164,7 +164,10 @@ async function applyTranslations(lang) {
     }
   }
 
-  // Atualiza o conteúdo do elemento <pre> com base no idioma selecionado
+  // Keeps the page language in sync for screen readers and search engines
+document.documentElement.lang = lang;
+
+// Atualiza o conteúdo do elemento <pre> com base no idioma selecionado
 const introPre = document.getElementById('intro-pre');
 if (introPre) {
   const safeIntro = DOMPurify.sanitize(translations[lang]?.introText || '');

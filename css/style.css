@@ -1030,3 +1030,200 @@ footer .footer-p {
 body.light-mode .footer-p {
   color: var(--text-light);
 }
+
+/* ============================================= */
+/* ===== 2026 UPDATE: PHOTO, PROJECTS, CONTACT ===== */
+/* ============================================= */
+
+/* Reserve the space of the header that is loaded with JavaScript (avoids layout shift) */
+#header {
+  min-height: 110px;
+}
+
+/* About: photo above the text */
+.about-photo {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  filter: grayscale(15%);
+}
+
+/* Links to the CV in the skills section */
+.cv-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+}
+
+/* Featured projects */
+.featured-projects {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.featured-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--secondary-color);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  overflow: hidden;
+  color: var(--text-dark);
+}
+
+body.dark-mode .featured-card {
+  background-color: #1b1b1b;
+  color: var(--text-light);
+}
+
+#projects-section .featured-card img {
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top left;
+}
+
+.featured-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  flex: 1;
+}
+
+.featured-body h3 {
+  font-family: var(--font-family-primary);
+  font-weight: 600;
+  font-size: 1.4em;
+  margin: 0;
+}
+
+.featured-body p {
+  font-family: var(--font-family-secondary);
+  font-size: 0.9em;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.featured-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.featured-tags li {
+  font-family: var(--font-family-secondary);
+  font-size: 0.75em;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 1em;
+  background-color: var(--primary-color);
+  color: var(--text-light);
+}
+
+body.dark-mode .featured-tags li {
+  background-color: var(--text-light);
+  color: var(--primary-color);
+}
+
+.featured-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin-top: auto !important;
+}
+
+.featured-links a,
+.cv-links a,
+.contact-links a {
+  font-family: var(--font-family-secondary);
+  font-weight: 600;
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.featured-links a:hover,
+.featured-links a:focus-visible,
+.cv-links a:hover,
+.cv-links a:focus-visible,
+.contact-links a:hover,
+.contact-links a:focus-visible {
+  text-decoration-thickness: 2px;
+}
+
+.more-projects-title {
+  font-family: var(--font-family-primary);
+  font-weight: 500;
+  font-size: 1.6em;
+  margin-top: 3rem;
+  color: var(--text-dark);
+}
+
+body.dark-mode .more-projects-title {
+  color: var(--text-light);
+}
+
+/* Contact */
+#contact-section .contact-title {
+  font-family: var(--font-family-primary);
+  font-weight: 500;
+  font-size: 2.5em;
+  color: var(--text-dark);
+}
+
+body.dark-mode #contact-section .contact-title {
+  color: var(--text-light);
+}
+
+#contact-section .contact-text {
+  font-size: 1em;
+  width: auto;
+  max-width: 640px;
+  font-family: var(--font-family-secondary);
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+  list-style: none;
+  padding: 0;
+  color: var(--text-dark);
+}
+
+body.dark-mode .contact-links {
+  color: var(--text-light);
+}
+
+/* Visible keyboard focus */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 3px;
+}
+
+@media (min-width: 768px) {
+  .featured-projects {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .featured-projects {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  #about-section .about-text {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+}
