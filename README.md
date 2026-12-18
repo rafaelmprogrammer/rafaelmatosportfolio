@@ -2,7 +2,7 @@
 
 **Live site:** https://rafaelmprogrammer.github.io/rafaelmatosportfolio/
 
-Personal portfolio of Rafael Matos, junior back-end developer (Java, Spring Boot) with full-stack experience. Bilingual (English and Portuguese), with light and dark themes.
+Personal portfolio of Rafael Matos, full stack developer (Java and Spring Boot on the back end, React and Next.js on the front end). Bilingual (English and Portuguese), with light and dark themes.
 
 ## Featured projects
 
@@ -14,15 +14,17 @@ Personal portfolio of Rafael Matos, junior back-end developer (Java, Spring Boot
 
 ## Built with
 
-HTML5, CSS3, JavaScript, Bootstrap 5, Swiper, Lottie and DOMPurify (translations are loaded from JSON files and sanitised before being shown).
+HTML5, CSS3, JavaScript, Bootstrap 5, Swiper, Lottie and DOMPurify (translations are loaded from JSON files and sanitised before being shown). All libraries and fonts (Montserrat and Roboto, SIL Open Font License) are served from this site, with no third-party requests.
+
+**Note for future changes:** `assets/vendor/bootstrap.min.css` only keeps the Bootstrap classes this site uses (233 KB → 18 KB). If you add new Bootstrap classes, regenerate it from the full copy in `assets/vendor/bootstrap.full.min.css` (for example with PurgeCSS), or point the pages to the full file. `assets/vendor/lottie.min.js` is the "light" Lottie player (SVG only), which is all the logo animation needs. After each release, change the `?v=` number on the CSS and JS links so visitors get the new files.
 
 ## What changed in the December 2026 update
 
 * Content aligned with the CV: back-end focus, education, experience and a photo.
 * New "Featured projects" section; the earlier projects moved to "More projects".
-* Contact section for recruiters (email, LinkedIn, GitHub and CV download in English and Portuguese).
-* Faster loading: images converted to WebP with fixed dimensions (page weight went from about 21 MB to under 2 MB), and space reserved for the header to avoid layout shifts.
-* Accessibility: labels on the side navigation, the page language follows the selected language, visible keyboard focus and fixed section titles that were not shown.
+* Contact section for recruiters (email, LinkedIn, GitHub and Instagram); the CV in English and Portuguese is in the skills section.
+* Faster loading: images converted to WebP with fixed dimensions (page weight went from about 21 MB to under 1 MB), self-hosted fonts and libraries, trimmed Bootstrap CSS and space reserved for every image so nothing jumps while the page loads. PageSpeed Insights: 100 in every category on mobile and desktop.
+* Accessibility: WCAG 2.2 target sizes, a high-contrast keyboard focus colour in both themes, labels on the side navigation, the page language follows the selected language, visible keyboard focus and fixed section titles that were not shown.
 
 ## Credits
 

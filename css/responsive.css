@@ -2753,3 +2753,41 @@ input:focus-visible + .slider {
 }
 #curriculum-section .frameworks li,
 #curriculum-section .languages li { white-space: nowrap; }
+
+/* Hero statue: give its box a width before the image arrives, so nothing jumps when it loads
+   (the box used to be 0px wide until the download finished: that was the layout shift) */
+#intro-section .intro-image { box-sizing: border-box; }
+@media (max-width: 575px) {
+  #intro-section .intro-image { width: 100%; }
+}
+@media (min-width: 576px) and (max-width: 767px) {
+  #intro-section .intro-image { width: min(100%, 630px); }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+  #intro-section .intro-image { width: min(100%, 630px); }
+  #intro-section .intro-image img { width: 420px; max-width: 100%; }
+}
+
+/* ===== Keyboard focus: one clear colour, taken from the statues ===== */
+:root { --focus-ring: #0b6a82; }               /* light mode: deep teal on light grey */
+body.dark-mode { --focus-ring: #6fd3f0; }      /* dark mode: light statue blue on black */
+
+body :is(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 3px solid var(--focus-ring) !important;
+  outline-offset: 3px !important;
+  box-shadow: none !important;
+  border-radius: 4px;
+}
+/* Theme switch: the real checkbox is hidden, so ring the visible slider */
+body .theme-switch input:focus-visible + .slider {
+  outline: 3px solid var(--focus-ring) !important;
+  outline-offset: 3px;
+}
+/* Logo: ring only the clickable mark */
+body header .navbar-brand:focus-visible { outline: none !important; }
+body header .navbar-brand:focus-visible::after {
+  outline: 3px solid var(--focus-ring) !important;
+  outline-offset: 2px;
+}
+/* Project cards in the carousel and the tool tiles keep their rounded shape */
+body .mySwiper a:focus-visible { border-radius: 12px; }
