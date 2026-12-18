@@ -53,7 +53,9 @@
   "emailMe": "Enviar email",
   "educationItem4": "2026<br/>Certificados<br/>Front-end Developer (Credly) · Java OCP e Spring Boot em emissão",
   "experienceItem5": "2024<br/>Global Game Jam<br/>3.º lugar · programador de UI/UX",
-  "toolsLine": "<strong>Bases de dados e ferramentas:</strong> MySQL · PostgreSQL · Maven · Swagger / OpenAPI · Playwright · Jira / Scrum",
-  "a11yLine": "<strong>Acessibilidade:</strong> WCAG 2.2 · axe-core · Lighthouse",
-  "spokenLine": "<strong>Línguas:</strong> português (nativo) · inglês (B1)"
+  "toolsTitle": "Bases de dados e ferramentas",
+  "a11yTitle": "Acessibilidade",
+  "spokenTitle": "Línguas",
+  "langPT": "Português · nativo",
+  "langEN": "Inglês · B1"
 }

@@ -8,7 +8,7 @@ async function loadTranslations(lang) {
     console.log(`Carregando traduções para o idioma: ${lang}`);
     // Caminho para os arquivos JSON
     const response = await fetch(
-      `./translations/${lang}.json?v=20261218b` // change v= on each release so visitors get new texts
+      `./translations/${lang}.json?v=20261218c` // change v= on each release so visitors get new texts
     );
     if (!response.ok) {
       throw new Error(

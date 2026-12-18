@@ -28,8 +28,8 @@
     <!-- The slider is below the fold: its CSS does not need to block the first paint -->
     <link rel="stylesheet" href="./assets/vendor/swiper-bundle.min.css" media="print" onload="this.media='all'" />
     <!--Including External file of CSS-->
-    <link rel="stylesheet" href="./css/style.css?v=20261218b" />
-    <link rel="stylesheet" href="./css/responsive.css?v=20261218b" />
+    <link rel="stylesheet" href="./css/style.css?v=20261218c" />
+    <link rel="stylesheet" href="./css/responsive.css?v=20261218c" />
     <meta name="google-site-verification" content="mDMg3s7XUu58Vy5yBod3UznkIYVxJ1rZsUez2aaK6H8" />
   </head>
   <body class="dark-mode">
@@ -330,9 +330,18 @@
           </div>
         </div>
         <div class="skills-extra">
-          <p data-translate="toolsLine"><strong>Databases &amp; tools:</strong> MySQL · PostgreSQL · Maven · Swagger / OpenAPI · Playwright · Jira / Scrum</p>
-          <p data-translate="a11yLine"><strong>Accessibility:</strong> WCAG 2.2 · axe-core · Lighthouse</p>
-          <p data-translate="spokenLine"><strong>Spoken languages:</strong> Portuguese (native) · English (B1)</p>
+          <div class="skill-group">
+            <h3 data-translate="toolsTitle">Databases &amp; tools</h3>
+            <ul class="chips"><li>MySQL</li><li>PostgreSQL</li><li>Maven</li><li>Swagger / OpenAPI</li><li>Playwright</li><li>Jira / Scrum</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 data-translate="a11yTitle">Accessibility</h3>
+            <ul class="chips"><li>WCAG 2.2</li><li>axe-core</li><li>Lighthouse</li></ul>
+          </div>
+          <div class="skill-group">
+            <h3 data-translate="spokenTitle">Spoken languages</h3>
+            <ul class="chips"><li data-translate="langPT">Portuguese · native</li><li data-translate="langEN">English · B1</li></ul>
+          </div>
         </div>
         <p class="cv-links mx-3 my-4">
           <a href="./assets/cv/Rafael_Matos_CV_EN.pdf" target="_blank" rel="noopener noreferrer" data-translate="cvEN">CV (English, PDF)</a>
@@ -537,10 +546,9 @@
         <p class="contact-text mx-3" data-translate="contactText">I'm open to junior back-end or full-stack roles. Send me an email or a message on LinkedIn.</p>
         <a class="contact-btn mx-3" href="mailto:rafaelmatos.programmer@gmail.com" data-translate="emailMe">Send me an email</a>
         <ul class="contact-links mx-3">
-          <li><a href="mailto:rafaelmatos.programmer@gmail.com">rafaelmatos.programmer@gmail.com</a></li>
           <li><a href="https://www.linkedin.com/in/rafael-matos-8227ab317/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
           <li><a href="https://github.com/rafaelmprogrammer" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-          <li><a href="./assets/cv/Rafael_Matos_CV_EN.pdf" target="_blank" rel="noopener noreferrer" data-translate="downloadCV">Download CV</a></li>
+          <li><a href="https://www.instagram.com/rafaelmatosprogrammer" target="_blank" rel="noopener noreferrer">Instagram</a></li>
         </ul>
         <figure class="d-flex mx-auto img-fluid justify-content-end my-0">
           <img
@@ -565,7 +573,7 @@
 
 
     <!-- Custom Scripts -->
-    <script src="./js/translations.js?v=20261218b" defer></script>
-    <script src="./js/main.js?v=20261218b" defer></script>
+    <script src="./js/translations.js?v=20261218c" defer></script>
+    <script src="./js/main.js?v=20261218c" defer></script>
   </body>
 </html>
