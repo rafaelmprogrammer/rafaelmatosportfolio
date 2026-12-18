@@ -283,6 +283,14 @@ async function loadHeaderAndFooter() {
       autoplay: true,
       path: 'data.json',
     });
+    // The logo is decorative (the link already says "Home"): hide the SVG text from screen readers
+    animation.addEventListener('DOMLoaded', () => {
+      const svg = document.querySelector('#logo-animado svg');
+      if (svg) {
+        svg.setAttribute('aria-hidden', 'true');
+        svg.querySelectorAll('[aria-label]').forEach((el) => el.removeAttribute('aria-label'));
+      }
+    });
 
     setupLanguageSwitch();
   } catch (error) {

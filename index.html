@@ -20,22 +20,22 @@
     <!--Put here the final preferred version of the page - PREENCHER-->
     <link rel="canonical" href="https://rafaelmprogrammer.github.io/rafaelmatosportfolio/index.html" />
     <!--Including Bootstrap-->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
-      crossorigin="anonymous"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"
-    />
+    <!-- Start loading the main image (LCP) as early as possible -->
+    <link rel="preload" as="image" href="./assets/profile/44-1.webp" fetchpriority="high" />
+    <!-- Fonts: one request, loaded in parallel with the CSS (was an @import inside style.css) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300..700&family=Roboto:wght@300..700&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300..700&family=Roboto:wght@300..700&display=swap" /></noscript>
+    <link rel="stylesheet" href="./assets/vendor/bootstrap.min.css" />
+    <!-- The slider is below the fold: its CSS does not need to block the first paint -->
+    <link rel="stylesheet" href="./assets/vendor/swiper-bundle.min.css" media="print" onload="this.media='all'" />
     <!--Including External file of CSS-->
     <link rel="stylesheet" href="./css/style.css" />
     <link rel="stylesheet" href="./css/responsive.css" />
     <meta name="google-site-verification" content="mDMg3s7XUu58Vy5yBod3UznkIYVxJ1rZsUez2aaK6H8" />
   </head>
-  <body>
+  <body class="dark-mode">
     <!--Main content of the website-->
     <div id="header"></div>
     <main>
@@ -101,12 +101,12 @@
           class="intro-text-block my-0 mx-auto text-start"
           id="intro-pre"
           data-translate="introText"
-        ></div>
+        ><div class='hello-role'><span class='hello'>[HELLO</span><span class='role'>I'm a Junior Back-end Developer · Java &amp; Spring Boot</span></div><span class='world'>WORLD!)</span><span class='tagline'>Building reliable, tested and accessible software</span></div>
         <!-- Image -->
         <figure class="intro-image d-flex img-fluid">
           <img
             src="./assets/profile/44-1.webp"
-            width="900" height="1024"
+            width="600" height="683"
             fetchpriority="high"
             alt="Greek digital art with futuristic style. Design por Ziga Testen."
             title="Design por Ziga Testen, Figma Community. Licença CC BY 4.0. https://www.figma.com/community/file/1274534722513745252"
@@ -134,7 +134,7 @@
         <figure class="d-flex img-fluid my-auto">
           <img
             src="./assets/profile/44-3.webp"
-            width="900" height="1034"
+            width="600" height="689"
             class="rounded float-start"
             alt="Greek Sculpture Image. Design por Ziga Testen. Alterado por Viviana Sousa."
             title="Design por Ziga Testen, Figma Community. Alterado por Viviana Sousa. Licença CC BY 4.0. https://www.figma.com/community/file/1274534722513745252"
@@ -152,17 +152,12 @@
           loading="lazy"
         />
         <p class="mx-3" data-translate="aboutText1">
-          I'm a Junior Full Stack Developer with a passion for technology,
-          problem solving and creating responsive, dynamic websites and
-          applications that offer an intuitive user experience.
+          I'm a junior back-end developer who works mainly with Java and Spring Boot, with full-stack experience in React and Next.js. Before programming I was a registered nurse: I learned to stay calm under pressure, work in a team and think about the people who use what I build.
         </p>
         <p class="mx-3" data-translate="aboutText2">
-          I'm focused on learning new technologies and constantly improving my
-          skills, whether through personal projects or collaborating as part of
-          a team. I love new challenges and value a work environment that
-          encourages innovation and continuous growth.
+          I trained as a Full Stack Developer at Tokio School, built more than eight websites for real clients and co-founded INCLUX, a startup focused on digital accessibility.
         </p>
-        <p class="mx-3" data-translate="aboutText3"></p>
+        <p class="mx-3" data-translate="aboutText3">I'm looking for a junior back-end or full-stack role where I can keep learning and write clean, tested and secure code. Remote, hybrid or on-site in Leiria.</p>
         </div>
       </section>
       <!--Section Education-->
@@ -171,23 +166,23 @@
           My Education
         </h2>
         <ul class="mx-3">
-          <li class="text-start" data-translate="educationItem1"></li>
-          <li class="text-start" data-translate="educationItem2"></li>
-          <li class="text-start" data-translate="educationItem3"></li>
+          <li class="text-start" data-translate="educationItem1">Sept 2024 – Nov 2026<br/>Tokio School<br/>Full Stack Developer</li>
+          <li class="text-start" data-translate="educationItem2">Feb 2024 – Jun 2024<br/>IEFP<br/>.NET Programming</li>
+          <li class="text-start" data-translate="educationItem3">2016 – 2021<br/>University of Évora<br/>Bachelor's in Nursing</li>
         </ul>
         <h2 class="text-start mx-3 my-4" data-translate="experience">
           My Experience
         </h2>
         <ul class="mx-3">
-          <li class="text-start" data-translate="experienceItem1"></li>
-          <li class="text-start" data-translate="experienceItem2"></li>
-          <li class="text-start" data-translate="experienceItem3"></li>
-          <li class="text-start" data-translate="experienceItem4"></li>
+          <li class="text-start" data-translate="experienceItem1">2026 – Present<br/>INCLUX<br/>Co-founder &amp; Full Stack Developer</li>
+          <li class="text-start" data-translate="experienceItem2">Oct 2025 – Jun 2026<br/>Be iT Agency<br/>Web Developer (internship, then freelance)</li>
+          <li class="text-start" data-translate="experienceItem3">2024 – 2026<br/>Freelance<br/>Web Developer</li>
+          <li class="text-start" data-translate="experienceItem4">2021 – 2024<br/>Previous career<br/>Registered Nurse</li>
         </ul>
         <figure class="d-flex mx-auto img-fluid justify-content-center">
           <img
             src="./assets/profile/group-33.webp"
-            width="700" height="730"
+            width="450" height="469"
             alt="Glass Sculpture Image. Design por Design Garage. Alterado por Viviana Sousa."
             title="Design por Design Garage, Figma Community. Alterado por Viviana Sousa. Licença CC BY 4.0. https://www.figma.com/community/file/1408104913207210369/glass-sculpture"
                     loading="lazy"
@@ -309,7 +304,7 @@
               alt="FilmoTokio film page with poster, cast and the form to rate the film" />
             <div class="featured-body">
               <h3>FilmoTokio</h3>
-              <p data-translate="filmoDescription"></p>
+              <p data-translate="filmoDescription">Spring Boot final project at Tokio School (grade 20/20). A film community app with role-based access, a JWT REST API documented with Swagger, a scheduled Spring Batch job, 26 automated tests and Docker.</p>
               <ul class="featured-tags">
                 <li>Java 11</li><li>Spring Boot</li><li>Spring Security</li><li>JWT</li><li>MySQL</li><li>Docker</li>
               </ul>
@@ -323,7 +318,7 @@
               alt="Lord of the Rings Battle: battle log with hero strikes in green and beast strikes in red" />
             <div class="featured-body">
               <h3>Lord of the Rings Battle</h3>
-              <p data-translate="lotrDescription"></p>
+              <p data-translate="lotrDescription">Java final project at Tokio School. A turn-based battle game with a JavaFX window and a console mode, 34 automated tests in GitHub Actions and keyboard-only play following WCAG 2.2 principles.</p>
               <ul class="featured-tags">
                 <li>Java 21</li><li>JavaFX</li><li>JUnit 5</li><li>Maven</li><li>GitHub Actions</li>
               </ul>
@@ -338,7 +333,7 @@
               alt="Seda Lounge restaurant website home page" />
             <div class="featured-body">
               <h3 data-translate="restaurantTitle">Restaurant Website</h3>
-              <p data-translate="restaurantDescription"></p>
+              <p data-translate="restaurantDescription">Front-end final project at Tokio School (grade 96/100). A responsive, bilingual React website with online booking and form validation. Lighthouse 98–100.</p>
               <ul class="featured-tags">
                 <li>React</li><li>React Router</li><li>Bootstrap</li><li>i18next</li><li>GitHub Pages</li>
               </ul>
@@ -491,7 +486,7 @@
       <!--Section Contact-->
       <section id="contact-section" class="text-start">
         <h2 class="contact-title text-start my-4 mx-3" data-translate="contactTitle">Let's work together</h2>
-        <p class="contact-text mx-3" data-translate="contactText"></p>
+        <p class="contact-text mx-3" data-translate="contactText">I'm open to junior back-end or full-stack roles. Send me an email or a message on LinkedIn.</p>
         <ul class="contact-links mx-3">
           <li><a href="mailto:rafaelmatos.programmer@gmail.com">rafaelmatos.programmer@gmail.com</a></li>
           <li><a href="https://www.linkedin.com/in/rafael-matos-8227ab317/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
@@ -501,7 +496,7 @@
         <figure class="d-flex mx-auto img-fluid justify-content-end my-0">
           <img
             src="./assets/profile/glass-sculpture-of-hera.webp"
-            width="900" height="602"
+            width="700" height="468"
             alt="Greek Sculpture Image. Design por Design Garage."
             title="Design por Design Garage, Figma Community. Licença CC BY 4.0. https://www.figma.com/community/file/1408104913207210369/glass-sculpture"
                       loading="lazy"
@@ -514,19 +509,14 @@
     <div id="footer"></div>
     <!-- Scripts -->
     <!-- Bootstrap Bundle (includes Popper) -->
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-      crossorigin="anonymous" defer
-    ></script>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js" defer></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.0/lottie.min.js" defer></script>
-        <script src="https://cdn.jsdelivr.net/npm/dompurify@3.0.5/dist/purify.min.js" defer></script>
+    <script src="./assets/vendor/bootstrap.bundle.min.js" defer></script>
+    <script src="./assets/vendor/swiper-bundle.min.js" defer></script>
+    <script src="./assets/vendor/lottie.min.js" defer></script>
+        <script src="./assets/vendor/purify.min.js" defer></script>
 
 
     <!-- Custom Scripts -->
     <script src="./js/translations.js" defer></script>
-    <script src="lottie.js" defer></script>
     <script src="./js/main.js" defer></script>
   </body>
 </html>
