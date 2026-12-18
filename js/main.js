@@ -17,9 +17,9 @@ function toggleTheme(isDarkMode) {
 // Configurar o tema inicial com base no localStorage
 function initializeTheme() {
   // Verifica se o tema salvo no localStorage é 'dark'
-  const savedTheme = localStorage.getItem('theme') === 'dark';
-  // Aplica o tema salvo
-  toggleTheme(savedTheme);
+  // Dark mode by default; if the visitor already chose a theme, keep their choice
+  const savedTheme = localStorage.getItem('theme');
+  toggleTheme(savedTheme ? savedTheme === 'dark' : true);
 }
 
 // Gerenciar o botão de alternância de tema
