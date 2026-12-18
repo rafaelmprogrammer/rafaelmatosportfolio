@@ -2,6 +2,8 @@
 
 **Live site:** https://rafaelmprogrammer.github.io/rafaelmatosportfolio/
 
+![Portfolio demo: dark mode, sections, projects, language and theme switch](docs/portfolio-demo.gif)
+
 Portfolio of Rafael Matos, full stack developer (Java and Spring Boot on the back end, React and Next.js on the front end). Bilingual (English and Portuguese), with light and dark themes.
 
 ## Featured projects
