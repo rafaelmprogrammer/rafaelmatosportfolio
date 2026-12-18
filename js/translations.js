@@ -5,10 +5,9 @@ let translations = {};
 // Função para carregar as traduções
 async function loadTranslations(lang) {
   try {
-    console.log(`Carregando traduções para o idioma: ${lang}`);
     // Caminho para os arquivos JSON
     const response = await fetch(
-      `./translations/${lang}.json?v=20261218c` // change v= on each release so visitors get new texts
+      `./translations/${lang}.json?v=20261218d` // change v= on each release so visitors get new texts
     );
     if (!response.ok) {
       throw new Error(
@@ -17,7 +16,6 @@ async function loadTranslations(lang) {
     }
     const data = await response.json();
     translations[lang] = data; // Armazena as traduções no objeto global
-    console.log(`Traduções carregadas para o idioma: ${lang}`, data);
     return true;
   } catch (error) {
     console.error(
@@ -30,7 +28,6 @@ async function loadTranslations(lang) {
 
 // Função para atualizar o texto da página
 async function updatePageLanguage(lang) {
-  console.log(`Atualizando idioma para: ${lang}`);
   await applyTranslations(lang);
 }
 

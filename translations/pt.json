@@ -20,7 +20,6 @@
   "myProjects": "&lt;/Os meus Projetos&gt;",
   "companyTitle": "Projeto de Site para Empresa",
   "companyDescription": "Para este projeto, desenhei e desenvolvi um website moderno e responsivo para uma agência de desenvolvimento web fictícia, mostrando tanto as minhas capacidades de design UI/UX como as minhas capacidades de desenvolvimento front-end. Criei o layout e a identidade visual do zero, concentrando-me numa tipografia limpa, numa hierarquia clara e numa estética profissional. O site foi construído utilizando HTML 5, CSS 3 e Bootstrap 5, com um comportamento responsivo otimizado para vários tamanhos de ecrã. As principais caraterísticas incluem uma secção de serviços, transições animadas e um formulário de contacto - tudo com um estilo consistente para manter uma sensação de marca coesa. Este projeto demonstra a minha capacidade de levar um conceito desde o design inicial até à implementação totalmente funcional.",
-  "viewAllProjects": "Ver mais do projeto",
   "laryGameTitle": "Lary The Fairy",
   "laryGameDescription": "Lary the Fairy foi desenvolvido no âmbito de uma Game Jam onde fui programador criando as mecânicas de um jogo de plataforma em 3D (movimento, jump, morte do player, câmara, UI, etc.)",
   "abletonTitle": "Ableton About Page",
@@ -49,7 +48,6 @@
   "moreProjects": "Mais projetos",
   "contactTitle": "Vamos trabalhar juntos?",
   "contactText": "Estou disponível para funções de back-end ou full stack júnior. Envie-me um email ou uma mensagem no LinkedIn.",
-  "downloadCV": "Descarregar CV",
   "emailMe": "Enviar email",
   "educationItem4": "2026<br/>Certificados<br/>Front-end Developer (Credly) · Java OCP e Spring Boot em emissão",
   "experienceItem5": "2024<br/>Global Game Jam<br/>3.º lugar · programador de UI/UX",
@@ -57,5 +55,7 @@
   "a11yTitle": "Acessibilidade",
   "spokenTitle": "Línguas",
   "langPT": "Português · nativo",
-  "langEN": "Inglês · B1"
+  "langEN": "Inglês · B1",
+  "viewCode": "Ver o código no GitHub",
+  "viewItch": "Ver o jogo no itch.io"
 }

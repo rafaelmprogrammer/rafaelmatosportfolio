@@ -95,7 +95,7 @@ function setupScrollToTopButton() {
     // Exibe o botão se a rolagem for para cima e estiver além de 20px
     myButton.style.display =
       currentScrollPosition < lastScrollPosition && currentScrollPosition > 20
-        ? 'block'
+        ? 'flex'
         : 'none';
     lastScrollPosition = currentScrollPosition;
   });
@@ -113,10 +113,6 @@ function setupIntroText() {
   const lang = localStorage.getItem('language') || 'en'; // Define o idioma padrão como 'en'
   if (introPre) {
     const rawContent = translations[lang]?.introText || ''; 
-    console.log(
-      'Conteúdo carregado para introText:',
-      rawContent
-    );
     introPre.innerHTML = safeContent;
   }
 }
@@ -126,7 +122,6 @@ function setupLanguageSwitch() {
   const langLinks = document.querySelectorAll('.lang-switch .nav-link');
   const savedLanguage = localStorage.getItem('language') || 'en';
 
-  console.log(`Idioma salvo no localStorage: ${savedLanguage}`);
   updatePageLanguage(savedLanguage);
 
   langLinks.forEach((link) => {
@@ -135,11 +130,7 @@ function setupLanguageSwitch() {
 
     link.addEventListener('click', (e) => {
       e.preventDefault();
-      console.log(`Alterando idioma para: ${lang}`);
       localStorage.setItem('language', lang); // Salva o idioma no localStorage
-      console.log(
-        `Idioma atualizado no localStorage: ${localStorage.getItem('language')}`
-      );
       langLinks.forEach((l) => l.classList.remove('active'));
       link.classList.add('active');
       updatePageLanguage(lang); // Atualiza o idioma
@@ -149,13 +140,9 @@ function setupLanguageSwitch() {
 
 /* Função para aplicar traduções*/
 async function applyTranslations(lang) {
-  console.log(`Aplicando traduções para o idioma: ${lang}`);
 
   // Verifica se as traduções foram carregadas
   if (!translations[lang]) {
-    console.warn(
-      `Traduções para o idioma ${lang} não foram carregadas. Tentando carregar...`
-    );
     const loaded = await loadTranslations(lang); // Tenta carregar as traduções
     if (!loaded) {
       console.error(`Falha ao carregar as traduções para o idioma: ${lang}`);
@@ -179,9 +166,6 @@ document.querySelectorAll('[data-translate]').forEach((element) => {
   if (key && translations[lang][key]) {
     const safeTranslation = DOMPurify.sanitize(translations[lang][key]);
     element.innerHTML = safeTranslation;
-    console.log(`Traduzindo elemento: ${key} para ${translations[lang][key]}`);
-  } else {
-    console.warn(`Chave de tradução não encontrada: ${key}`);
   }
 });
 }
@@ -292,6 +276,18 @@ async function loadHeaderAndFooter() {
     });
 
     setupLanguageSwitch();
+
+    // On phones, close the menu after a link is chosen
+    const menu = document.getElementById('mainNavbar');
+    if (menu && window.bootstrap) {
+      menu.querySelectorAll('a.nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          if (menu.classList.contains('show')) {
+            bootstrap.Collapse.getOrCreateInstance(menu).hide();
+          }
+        });
+      });
+    }
   } catch (error) {
     console.error('Erro ao carregar o header ou footer:', error);
   }

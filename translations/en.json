@@ -20,7 +20,6 @@
   "myProjects": "&lt;/My Projects&gt;",
   "companyTitle": "Company Site",
   "companyDescription": "For this project, I designed and developed a modern, responsive website for a fictional web development agency, showcasing both my UI/UX design skills and front-end development abilities. I created the layout and visual identity from scratch, focusing on clean typography, clear hierarchy, and a professional aesthetic. The site was built using HTML 5, CSS 3, and Bootstrap 5, with responsive behavior optimized for various screen sizes. Key features include a services section, animated transitions, and a contact form—all styled consistently to maintain a cohesive brand feel. This project demonstrates my ability to take a concept from initial design through to fully functional deployment.",
-  "viewAllProjects": "View all projects",
   "laryGameTitle": "Lary The Fairy",
   "laryGameDescription": "Lary the Fairy was developed as part of a Game Jam where I was a programmer creating the mechanics of a 3D platform game (movement, jumping, player death, camera, UI, etc.).",
   "abletonTitle": "Ableton About Page",
@@ -49,7 +48,6 @@
   "moreProjects": "More projects",
   "contactTitle": "Let's work together",
   "contactText": "I'm open to junior back-end or full-stack roles. Send me an email or a message on LinkedIn.",
-  "downloadCV": "Download CV",
   "emailMe": "Send me an email",
   "educationItem4": "2026<br/>Certificates<br/>Front-end Developer (Credly) · Java OCP and Spring Boot being issued",
   "experienceItem5": "2024<br/>Global Game Jam<br/>3rd place · UI/UX programmer",
@@ -57,5 +55,7 @@
   "a11yTitle": "Accessibility",
   "spokenTitle": "Spoken languages",
   "langPT": "Portuguese · native",
-  "langEN": "English · B1"
+  "langEN": "English · B1",
+  "viewCode": "View the code on GitHub",
+  "viewItch": "See the game on itch.io"
 }

@@ -13,23 +13,27 @@
     />
     <link rel="icon" href="./assets/images/logo/logo_placeholder.png" type="image/png" />
     <link rel="icon" href="./assets/images/logo/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Rafael Matos | Full Stack Developer" />
+    <meta property="og:description" content="Junior back-end developer (Java, Spring Boot) with full-stack experience in React and Next.js. Projects, CV and contact." />
+    <meta property="og:url" content="https://rafaelmprogrammer.github.io/rafaelmatosportfolio/" />
+    <meta property="og:image" content="https://rafaelmprogrammer.github.io/rafaelmatosportfolio/assets/images/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <title>Rafael Matos | Full Stack Developer</title>
     <!--Put here the final preferred version of the page - PREENCHER-->
     <link rel="canonical" href="https://rafaelmprogrammer.github.io/rafaelmatosportfolio/index.html" />
     <!--Including Bootstrap-->
     <!-- Start loading the main image (LCP) as early as possible -->
     <link rel="preload" as="image" href="./assets/profile/44-1.webp" fetchpriority="high" />
-    <!-- Fonts: one request, loaded in parallel with the CSS (was an @import inside style.css) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300..700&family=Roboto:wght@300..700&display=swap" media="print" onload="this.media='all'" />
-    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300..700&family=Roboto:wght@300..700&display=swap" /></noscript>
+    <!-- Fonts are self-hosted in assets/fonts (no request to Google) -->
     <link rel="stylesheet" href="./assets/vendor/bootstrap.min.css" />
     <!-- The slider is below the fold: its CSS does not need to block the first paint -->
     <link rel="stylesheet" href="./assets/vendor/swiper-bundle.min.css" media="print" onload="this.media='all'" />
     <!--Including External file of CSS-->
-    <link rel="stylesheet" href="./css/style.css?v=20261218c" />
-    <link rel="stylesheet" href="./css/responsive.css?v=20261218c" />
+    <link rel="stylesheet" href="./css/style.css?v=20261218d" />
+    <link rel="stylesheet" href="./css/responsive.css?v=20261218d" />
     <meta name="google-site-verification" content="mDMg3s7XUu58Vy5yBod3UznkIYVxJ1rZsUez2aaK6H8" />
   </head>
   <body class="dark-mode">
@@ -157,16 +161,15 @@
 
       <!--Scroll to the top button-->
       <button
-        onclick="topFunction()"
         id="myBtn"
         title="Go to top"
+        aria-label="Go to top"
         class="px-1 py-1 justify-content-center"
       >
         <img
           class="img-fluid"
           src="./assets/images/icons/seta.svg"
-          alt="Icon of an arrow pointing up"
-          title="Arrow Icon"
+          alt=""
           loading="lazy"
         />
       </button>
@@ -185,8 +188,8 @@
             src="./assets/profile/44-1.webp"
             width="600" height="683"
             fetchpriority="high"
-            alt="Greek digital art with futuristic style. Design por Ziga Testen."
-            title="Design por Ziga Testen, Figma Community. Licença CC BY 4.0. https://www.figma.com/community/file/1274534722513745252"
+            alt="Greek sculpture in a futuristic digital style"
+            title="Image: Ziga Testen, Figma Community (CC BY 4.0)"
 
           />
         </figure>
@@ -211,8 +214,8 @@
             src="./assets/profile/44-3.webp"
             width="600" height="689"
             class="rounded float-start"
-            alt="Greek Sculpture Image. Design por Ziga Testen. Alterado por Viviana Sousa."
-            title="Design por Ziga Testen, Figma Community. Alterado por Viviana Sousa. Licença CC BY 4.0. https://www.figma.com/community/file/1274534722513745252"
+            alt="Greek sculpture of a bearded man"
+            title="Image: Ziga Testen, Figma Community (CC BY 4.0), edited by Viviana Sousa"
                       loading="lazy"
 
           />
@@ -248,8 +251,8 @@
           <img
             src="./assets/profile/group-33.webp"
             width="450" height="469"
-            alt="Glass Sculpture Image. Design por Design Garage. Alterado por Viviana Sousa."
-            title="Design por Design Garage, Figma Community. Alterado por Viviana Sousa. Licença CC BY 4.0. https://www.figma.com/community/file/1408104913207210369/glass-sculpture"
+            alt="Glass sculpture"
+            title="Image: Design Garage, Figma Community (CC BY 4.0), edited by Viviana Sousa"
                     loading="lazy"
 
             />
@@ -299,14 +302,14 @@
           <div class="braces">
             <img
               src="./assets/images/icons/chavetas1-brancas.svg"
-              alt="Left Brace"
+              alt=""
               class="left-brace"
                         loading="lazy"
 
             />
             <img
               src="./assets/images/icons/chavetas-brancas.svg"
-              alt="Right Brace"
+              alt=""
               class="right-brace"
                         loading="lazy"
 
@@ -414,7 +417,7 @@
                     >
                       <img
                         src="./assets/images/projects/company-website.webp" width="1200" height="800"
-                        alt="Company Webiste Model"
+                        alt="Company website mockup"
                                   loading="lazy"
 
                       />
@@ -554,8 +557,8 @@
           <img
             src="./assets/profile/glass-sculpture-of-hera.webp"
             width="700" height="468"
-            alt="Greek Sculpture Image. Design por Design Garage."
-            title="Design por Design Garage, Figma Community. Licença CC BY 4.0. https://www.figma.com/community/file/1408104913207210369/glass-sculpture"
+            alt="Glass sculpture of the goddess Hera"
+            title="Image: Design Garage, Figma Community (CC BY 4.0)"
                       loading="lazy"
 
           />
@@ -573,7 +576,7 @@
 
 
     <!-- Custom Scripts -->
-    <script src="./js/translations.js?v=20261218c" defer></script>
-    <script src="./js/main.js?v=20261218c" defer></script>
+    <script src="./js/translations.js?v=20261218d" defer></script>
+    <script src="./js/main.js?v=20261218d" defer></script>
   </body>
 </html>

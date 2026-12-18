@@ -2,8 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://rafaelmprogrammer.github.io/rafaelmatosportfolio/</loc>
-    <lastmod>2025-06-02</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://rafaelmprogrammer.github.io/rafaelmatosportfolio/portfolio.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://rafaelmprogrammer.github.io/rafaelmatosportfolio/companyWebsite.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://rafaelmprogrammer.github.io/rafaelmatosportfolio/abletonSite.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://rafaelmprogrammer.github.io/rafaelmatosportfolio/binTheGame.html</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://rafaelmprogrammer.github.io/rafaelmatosportfolio/laryTheFairyGame.html</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
 </urlset>

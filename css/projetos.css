@@ -344,3 +344,27 @@ body.light-mode .badge-projeto {
     border-radius: 23px; /* Bordas arredondadas */
   }
 }
+
+/* ===== Same side margins as the home page ===== */
+#main-projeto {
+  max-width: none !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding-left: var(--gutter) !important;
+  padding-right: var(--gutter) !important;
+}
+#main-projeto #titulo-projeto,
+#main-projeto #p-projeto,
+#main-projeto .tags-container {
+  margin-left: 0 !important;
+}
+#main-projeto .tags-container { justify-content: flex-start !important; }
+#main-projeto #a-projeto { text-align: left; }
+@media (min-width: 992px) {
+  #main-projeto { column-gap: clamp(32px, 5vw, 96px) !important; padding-top: 2em; }
+  #main-projeto #imagem-projeto {
+    margin-right: 0 !important;
+    max-width: 100% !important;
+  }
+  #main-projeto #a-projeto { justify-self: end; text-align: right; }
+}
