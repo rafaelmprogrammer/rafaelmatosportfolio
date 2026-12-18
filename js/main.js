@@ -198,7 +198,7 @@ function initializeSwiper() {
     grabCursor: true,
     centeredSlides: true,
     slidesPerView: 'auto',
-    initialSlide: 1,
+    initialSlide: 2, // start with the middle project
     coverflowEffect: {
       rotate: 30,
       stretch: 0,
