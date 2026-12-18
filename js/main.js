@@ -10,16 +10,14 @@ function toggleTheme(isDarkMode) {
   document.body.classList.toggle('dark-mode', isDarkMode);
   // Adiciona ou remove a classe 'light-mode' com base no valor de isDarkMode
   document.body.classList.toggle('light-mode', !isDarkMode);
-  // Salva o tema atual no localStorage para persistência
-  localStorage.setItem('theme', isDarkMode ? 'dark' : 'light');
 }
 
 // Configurar o tema inicial com base no localStorage
 function initializeTheme() {
-  // Verifica se o tema salvo no localStorage é 'dark'
-  // Dark mode by default; if the visitor already chose a theme, keep their choice
-  const savedTheme = localStorage.getItem('theme');
-  toggleTheme(savedTheme ? savedTheme === 'dark' : true);
+  // Dark mode by default. Only a choice made with the switch is remembered
+  // ('themeChoice'); the old 'theme' key was saved on every visit, so it is ignored.
+  const savedChoice = localStorage.getItem('themeChoice');
+  toggleTheme(savedChoice ? savedChoice === 'dark' : true);
 }
 
 // Gerenciar o botão de alternância de tema
@@ -33,6 +31,7 @@ function setupThemeToggle() {
   // Adiciona um evento para alternar o tema ao mudar o estado do botão
   themeToggle.addEventListener('change', () => {
     toggleTheme(themeToggle.checked);
+    localStorage.setItem('themeChoice', themeToggle.checked ? 'dark' : 'light');
   });
 }
 
